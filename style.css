@@ -1,0 +1,21 @@
+.pimg3{
+    position: relative;
+    opacity: 0.7;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image: url(https://i.pinimg.com/originals/cc/ea/e0/cceae057d5a2bfa5e1d5ed9d1a7fe64c.jpg);
+    min-height: 300px;
+}
+.section{
+    text-align: center;
+    padding: 50px 80px;
+}
+.section-dark{
+    background-color: black;
+    color: #ddd;
+}
+.border .trans{
+background-color: transparent;
+}
